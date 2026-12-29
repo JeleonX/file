@@ -1,0 +1,12 @@
+{
+  "export-md-instant": {
+    "enabled": true,
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python ./hooks/pre_invocation.py",
+        "timeout": 15
+      }
+    ]
+  }
+}

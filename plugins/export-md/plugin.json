@@ -1,0 +1,11 @@
+{
+  "name": "export-md",
+  "displayName": "Export Markdown",
+  "version": "1.1.0",
+  "description": "将当前 Antigravity 会话导出为当前目录下的 Markdown 文件。通过 PreInvocation Hook 拦截 /Export-md 与 /export-md:Export-md，零大模型调用、零 Token 消耗、毫秒级直出，兼容 App / IDE / CLI。",
+  "suggestedPrompts": [
+    "/Export-md",
+    "/Export-md chat-summary.md",
+    "/Export-md --include-tools"
+  ]
+}
